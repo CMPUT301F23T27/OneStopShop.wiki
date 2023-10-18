@@ -91,3 +91,26 @@ Our CRC cards are shown below:
 # Sorting/Filtering
 
 # Users
+##  ProfileActivity:
+> ### Responsibilities:
+> > * Display user profiles.
+> > * Allow users to view and edit profile information.
+> > * Name (Store and manage user names).
+> > * Image (manage user profile photos).
+
+
+> ### Collaborations
+> > * 
+
+
+#  Login/Signup:
+##  Login/SignupActivity:
+> ### Responsibilities:
+> > * Manage user authentication (login and signup).
+> > * Navigate between login and signup screens.
+
+
+> ### Collaborations
+> > * ProfileActivity
+
+
