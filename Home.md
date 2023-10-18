@@ -9,4 +9,4 @@ Welcome to the OneStopShop wiki!
 | Anhadpreet Singh  | anhadpre  |
 | Kyle Prince | kjprince  |
 | Nivit Singh | nivit  |
-| Romanshu  | Content Cell  |
+| Romanshu Bedi | romanshu  |
