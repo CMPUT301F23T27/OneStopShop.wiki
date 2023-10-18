@@ -33,6 +33,17 @@ Our CRC cards are shown below:
 
 
 # Item
+>### Responsibilities:
+>>* Store the name of the item.
+>>* Store the description of the item.
+>>* Store the manufacturer of the item.
+>>* Store the model of the item.
+>>* Store a collection of keywords or labels associated with the item for categorization or searching.
+>>* Store the serial number of the item if available.
+
+> ### Collaborations
+> > * Item Class
+
 
 # Sorting/Filtering
 
