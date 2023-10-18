@@ -6,7 +6,7 @@ Welcome to the OneStopShop wiki!
 | ------------- | ------------- |
 | Ahmad  | aolagunj  |
 | Aizal  | Content Cell  |
-| Anhad  | Content Cell  |
+| Anhadpreet Singh  | anhadpre  |
 | Kyle  | Content Cell  |
 | Nivit  | Content Cell  |
 | Romanshu  | Content Cell  |
