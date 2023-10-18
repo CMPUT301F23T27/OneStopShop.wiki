@@ -38,8 +38,9 @@ Our CRC cards are shown below:
 
 
 
-
 # Item
+
+## Item Class
 >### Responsibilities:
 >>* Store the name of the item.
 >>* Store the description of the item.
@@ -65,7 +66,7 @@ Our CRC cards are shown below:
 
 
 
-# ViewActivity:
+## ViewActivity:
 > ## Responsibilities:
 > > * Display item photo
 > > * Display the item values from InventoryController
@@ -75,7 +76,7 @@ Our CRC cards are shown below:
 > > * InventoryController
 > > * EditActivity
 
-# EditActivity
+## EditActivity
 > ## Responsibilities:
 > > * Displays button that lets user cancel the edit and return to ViewActivity
 > > * Allow users to edit the photo of an item
