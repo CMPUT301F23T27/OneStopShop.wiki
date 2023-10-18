@@ -100,7 +100,7 @@ Our CRC cards are shown below:
 
 
 > ### Collaborations
-> > * 
+> > * None
 
 
 #  Login/Signup:
