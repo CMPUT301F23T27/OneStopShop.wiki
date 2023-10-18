@@ -1,23 +1,28 @@
 Our CRC cards are shown below:
 
-# InventoryActivity:
-> ## Responsibilities:
+# Inventory
+##  InventoryActivity:
+> ### Responsibilities:
 > > * Display the list of items in the user interface.
 > > * Handle user interactions within the inventory view, such as item selection and deletion.
 > > * Communicate with the InventoryController to update the item list.
 
-> ## Collaborations
+> ### Collaborations
 > > * InventoryController
 > > * Item Class
 
 
 # InventoryController:
-> ## Responsibilities:
+> ### Responsibilities:
 > > * Tell the database to add and delete items.
 > > * Manage inventory-related operations.
 > > * Interface with the database for adding and deleting operations.
 
-> ## Collaborations
+> ### Collaborations
 > > * Inventory
 > > * InventoryDB
 > > * InventoryActivity
+
+# Item
+
+# Users
