@@ -67,29 +67,59 @@ Our CRC cards are shown below:
 
 
 ## ViewActivity:
-> ## Responsibilities:
+> ### Responsibilities:
 > > * Display item photo
 > > * Display the item values from InventoryController
 > > * Display a button that lets the user edit this item in EditActivity
-> ## Collaborations
+> ### Collaborations
 > > * Item
 > > * InventoryController
 > > * EditActivity
 
 ## EditActivity
-> ## Responsibilities:
+> ### Responsibilities:
 > > * Displays button that lets user cancel the edit and return to ViewActivity
 > > * Allow users to edit the photo of an item
 > > * Allows users to edit the values of the item
 > > * Displays a confirm button which lets the user confirm changes and return to ViewActivity
 > > * Displays a delete button that lets the user delete the item and returns to ViewActivity
-> ## Collaborations
+> ### Collaborations
 > > * Item
 > > * InventoryController
 > > * ViewActivity
 
 
 # Sorting/Filtering
+## SortFilterFragment:
+### Responsibilities:
+> > * Display user interface elements for sorting and filtering items.
+> > * Capture user preferences for sorting and filtering.
+> > * Communicate with the SortingAndFiltering class to apply sorting and filtering to the item list.
+### Collaborators:
+> > * SortFilterClass
+> > * InventoryActivity
+> > * InventoryController
+## SortFilterClass:
+### Responsibilities:
+> > * Implement the core logic for sorting and filtering the list of items.
+> > * Apply user-defined sorting criteria to the item list, such as sorting by date, description, make, or estimated value.
+> > * Apply user-defined filtering criteria, such as filtering by date range, description keywords, or make.
+> > * Ensure that the item list remains up to date based on user interactions and changes in the sorting and filtering criteria.
+### Collaborators:
+> > * SortFilterClass
+> > * InventoryController
+
+## Tag Class:
+### Responsibilities:
+> > * Represent a tag with its name and unique identifier.
+> > * Allow the creation and management of tags.
+> > * Support associating and removing tags with items.
+> > * Provide methods for retrieving items associated with a specific tag.
+> > * Enable the listing of all available tags.
+### Collaborators
+> > * InventoryController
+> > * InventoryActivity
+> > * Item
 
 # Users
 ##  ProfileActivity:
