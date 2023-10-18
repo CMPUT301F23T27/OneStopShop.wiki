@@ -12,7 +12,7 @@ Our CRC cards are shown below:
 > > * Item Class
 
 
-# InventoryController:
+## InventoryController:
 > ### Responsibilities:
 > > * Tell the database to add and delete items.
 > > * Manage inventory-related operations.
