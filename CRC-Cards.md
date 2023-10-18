@@ -18,6 +18,13 @@ Our CRC cards are shown below:
 > > * Manage inventory-related operations.
 > > * Interface with the database for adding and deleting operations.
 
+> ### Collaborations
+> > * Inventory
+> > * InventoryDB
+> > * InventoryActivity
+
+
+
 
 ##  InventoryDB:
 > ### Responsibilities:
