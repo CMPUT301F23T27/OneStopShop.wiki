@@ -5,7 +5,7 @@ Welcome to the OneStopShop wiki!
 | Name  | CCID |
 | ------------- | ------------- |
 | Ahmad  | aolagunj  |
-| Aizal  | Content Cell  |
+| Aizal Chopra | aizal |
 | Anhadpreet Singh  | anhadpre  |
 | Kyle Prince | kjprince  |
 | Nivit Singh | nivit  |
