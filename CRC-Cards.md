@@ -44,6 +44,28 @@ Our CRC cards are shown below:
 > ### Collaborations
 > > * Item Class
 
+# ViewActivity:
+> ## Responsibilities:
+> > * Display item photo
+> > * Display the item values from InventoryController
+> > * Display a button that lets the user edit this item in EditActivity
+> ## Collaborations
+> > * Item
+> > * InventoryController
+> > * EditActivity
+
+# EditActivity
+> ## Responsibilities:
+> > * Displays button that lets user cancel the edit and return to ViewActivity
+> > * Allow users to edit the photo of an item
+> > * Allows users to edit the values of the item
+> > * Displays a confirm button which lets the user confirm changes and return to ViewActivity
+> > * Displays a delete button that lets the user delete the item and returns to ViewActivity
+> ## Collaborations
+> > * Item
+> > * InventoryController
+> > * ViewActivity
+
 
 # Sorting/Filtering
 
