@@ -8,5 +8,5 @@ Welcome to the OneStopShop wiki!
 | Aizal  | Content Cell  |
 | Anhadpreet Singh  | anhadpre  |
 | Kyle Prince | kjprince  |
-| Nivit  | Content Cell  |
+| Nivit Singh | nivit  |
 | Romanshu  | Content Cell  |
