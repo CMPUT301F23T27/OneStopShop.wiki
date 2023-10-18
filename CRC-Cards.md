@@ -9,3 +9,15 @@ Our CRC cards are shown below:
 > ## Collaborations
 > > * InventoryController
 > > * Item Class
+
+
+# InventoryController:
+> ## Responsibilities:
+> > * Tell the database to add and delete items.
+> > * Manage inventory-related operations.
+> > * Interface with the database for adding and deleting operations.
+
+> ## Collaborations
+> > * Inventory
+> > * InventoryDB
+> > * InventoryActivity
