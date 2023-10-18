@@ -51,6 +51,20 @@ Our CRC cards are shown below:
 > ### Collaborations
 > > * Item Class
 
+## ScanActivity
+> ### Responsibilities:
+> > * Handle scanning functionality to capture item information.
+> > * Collaborate with the "Item" class to provide scanned item details
+
+> ### Collaborations
+> > * Collaborates with the "Item" class to capture item details during scanning.
+> > * May interact with other parts of the application, such as displaying scanned item information in the user interface
+
+
+
+
+
+
 # ViewActivity:
 > ## Responsibilities:
 > > * Display item photo
