@@ -50,7 +50,9 @@ Our CRC cards are shown below:
 >>* Store the serial number of the item if available.
 
 > ### Collaborations
-> > * Item Class
+> > * InventoryActivity
+> > * ViewActivity
+> > * InventoryController
 
 ## ScanActivity
 > ### Responsibilities:
