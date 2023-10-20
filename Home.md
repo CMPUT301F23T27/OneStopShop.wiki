@@ -13,9 +13,9 @@ Welcome to the OneStopShop wiki!
 
 # Project Milestones
 ## Project Part 1:
-> Team.txt: https://github.com/CMPUT301F23T27/OneStopShop/blob/main/doc/team.txt
+> [Team.txt](https://github.com/CMPUT301F23T27/OneStopShop/blob/main/doc/team.txt)
 ## Project Part 2:
-> Product Backlog: https://github.com/orgs/CMPUT301F23T27/projects/13/views/2
-> CRC Cards: https://github.com/CMPUT301F23T27/OneStopShop/wiki/CRC-Cards
-> Storyboard: https://github.com/CMPUT301F23T27/OneStopShop/wiki/StoryBoard
+> [Product Backlog](https://github.com/orgs/CMPUT301F23T27/projects/13/views/2)
+> [CRC Cards](https://github.com/CMPUT301F23T27/OneStopShop/wiki/CRC-Cards)
+> [Storyboard](https://github.com/CMPUT301F23T27/OneStopShop/wiki/StoryBoard)
 
