@@ -1,10 +1,10 @@
-#  Here are our wireframes:
+#  Wireframes:
 ![OneStopShop Wireframes](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/2d089eda-abdc-4b0a-86ed-9539ac6d94d1)
 
 
 
 
-# Here is the storyboard flow (Full flow at bottom):
+# Storyboard flow (full flow at bottom):
 ## Login/Logout Flow:
 > <img width="915" alt="Login" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/6e2a612d-1616-4569-ba20-9164e4f3ba58">
 
