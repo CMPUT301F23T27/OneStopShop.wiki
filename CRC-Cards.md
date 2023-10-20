@@ -22,6 +22,7 @@ Our CRC cards are shown below:
 > > * Inventory
 > > * InventoryDB
 > > * InventoryActivity
+> > * EditActivity
 
 
 
