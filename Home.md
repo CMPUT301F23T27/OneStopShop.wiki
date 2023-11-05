@@ -12,7 +12,7 @@ Welcome to the OneStopShop wiki!
 | Romanshu Bedi | romanshu  |
 
 ## Meeting Minutes
-> 
+> [Link][https://github.com/CMPUT301F23T27/OneStopShop/wiki/Meeting-Minutes]
 # Project Milestones
 ## Project Part 1:
 > [Team.txt](https://github.com/CMPUT301F23T27/OneStopShop/blob/main/doc/team.txt)
