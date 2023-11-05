@@ -11,6 +11,8 @@ Welcome to the OneStopShop wiki!
 | Nivit Singh | nivit  |
 | Romanshu Bedi | romanshu  |
 
+## Meeting Minutes
+> 
 # Project Milestones
 ## Project Part 1:
 > [Team.txt](https://github.com/CMPUT301F23T27/OneStopShop/blob/main/doc/team.txt)
