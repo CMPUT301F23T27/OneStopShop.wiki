@@ -3,10 +3,15 @@
 * Product Backlog
 * Split up wireframes to design on Figma
 > > Ahmad - Sorting 
+
 > > Kyle - View/Edit item page
+
 > > Anhad - landing page
+
 > > Romanshu - Add item
+
 > > Nivit - landing page
+
 > > Aizal - Login Page
 
 # Meeting 2 - October 19, 2023: 
@@ -18,12 +23,19 @@
 * Discussed project design
 * Updated wireframes
 * Split up development Process
+
 > > Ahmad - scan page
+
 > > Kyle - landing page
+
 > > Anhad - User Profile
+
 > > Romanshu - Add item
+
 > > Nivit - Authentication
+
 > > Aizal - View/Edit item page
+
 # Meeting 4 - November 2, 2023: 
 * Finished first sprint
 * Discussed development progress
