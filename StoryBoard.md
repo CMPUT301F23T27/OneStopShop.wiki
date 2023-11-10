@@ -1,5 +1,6 @@
 #  Wireframes:
-![OneStopShop Wireframes](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/2d089eda-abdc-4b0a-86ed-9539ac6d94d1)
+<img width="934" alt="Screenshot 2023-11-10 at 3 44 15 PM" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/b1582c03-2be9-4270-8029-9a2def338714">
+
 
 
 
