@@ -26,7 +26,7 @@ Welcome to the OneStopShop wiki!
 ## Project Part 3:
 > [Product Backlog](https://github.com/orgs/CMPUT301F23T27/projects/13/views/2)
 
-> [UML](https://github.com/CMPUT301F23T27/OneStopShop/wiki/CRC-Cards)
+> [UML](https://github.com/CMPUT301F23T27/OneStopShop/wiki/UML-Diagram)
 
 > [Storyboard](https://github.com/CMPUT301F23T27/OneStopShop/wiki/StoryBoard)
 
