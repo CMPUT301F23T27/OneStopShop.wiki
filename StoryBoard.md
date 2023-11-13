@@ -5,7 +5,7 @@
 
 
 ## Add Item/Scan Flow:
-<img width="938" alt="AddItem_Scan" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/de8b51b2-b4b8-4ae3-93c9-4fb94d865812">
+<img width="938" alt="AddItem_Scan" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/3751626f-1e43-4656-b8f3-7f3eef93ad9f">
 
 ## Edit Item/Photo Flow:
 <img width="958" alt="ViewItem" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/823859da-e7ee-4c6a-8cbf-af9251c1fbf0">
