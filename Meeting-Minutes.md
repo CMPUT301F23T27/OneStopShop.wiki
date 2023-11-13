@@ -41,4 +41,10 @@
 * Finished first sprint
 * Discussed development progress
 * Reviewed code for the sprint
-* Scheduled final sprint before project part 2 deadline
+* Scheduled final sprint before project part 3 deadline
+
+# Meeting 5 - November 9, 2023: 
+* Finished second sprint
+* Discussed development progress
+* Reviewed code for the sprint
+* Split up UML,Storyboard, Testing before project part 3 deadline
