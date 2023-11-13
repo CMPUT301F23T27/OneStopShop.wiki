@@ -2,17 +2,18 @@
 * Made wireframes
 * Product Backlog
 * Split up wireframes to design on Figma
-> > Ahmad - Sorting 
 
-> > Kyle - View/Edit item page
+* > Ahmad - Sorting 
 
-> > Anhad - landing page
+* > Kyle - View/Edit item page
 
-> > Romanshu - Add item
+* > Anhad - landing page
 
-> > Nivit - landing page
+* > Romanshu - Add item
 
-> > Aizal - Login Page
+* > Nivit - landing page
+
+* > Aizal - Login Page
 
 # Meeting 2 - October 19, 2023: 
 * Split up CRC Cards Section
