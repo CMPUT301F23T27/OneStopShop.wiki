@@ -12,7 +12,8 @@
 <img width="958" alt="ViewItem" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/823859da-e7ee-4c6a-8cbf-af9251c1fbf0">
 
 ## Sorting/Filtering/Searching Flow:
-> <img width="707" alt="Sort:Search" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/9ddc2ed0-c4f1-4d2a-aedc-026752b7314a">
+<img width="714" alt="Sort_Search" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/50a417fa-eb5f-473c-9b9d-4069cfb52d84">
+
 
 ## Add Tags Flow:
 <img width="930" alt="AddTags" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/b9719676-d67c-4aed-a275-b693d3815c18">
