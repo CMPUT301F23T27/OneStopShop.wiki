@@ -1,7 +1,8 @@
 
 # Storyboard flow (full flow at bottom):
 ## Login/Logout Flow:
-<img width="853" alt="Login_flow" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/a508b170-55d4-4089-b3ac-8f5008a63295">
+<img width="853" alt="Login_flow" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/851214e2-6b79-4198-bc0a-34325589b4f2">
+
 
 
 ## Add Item/Scan Flow:
