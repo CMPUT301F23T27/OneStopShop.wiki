@@ -48,3 +48,41 @@
 * Discussed development progress
 * Reviewed code for the sprint
 * Split up UML,Storyboard, Testing before project part 3 deadline
+
+# Meeting 6 - November 18, 2023: 
+* Discussed development progress
+* Reviewed code for the sprint
+* Split up development Process
+
+> > Ahmad - tag class
+
+> > Kyle - multiple select
+
+> > Anhad - xml for sorting/filtering
+
+> > Romanshu - filter by make/description
+
+> > Nivit - sort by make, date, etc.
+
+> > Aizal - filter by date
+
+# Meeting 7 - November 23, 2023: 
+* Discussed development progress
+* Reviewed code for the sprint
+* Split up development Process
+* Gave demo for our app to the TA
+
+# Meeting 8 - November 28, 2023: 
+* Discussed development progress
+* Reviewed code for the sprint
+* Talked about some changes and improvements
+
+# Meeting 9 - December 3, 2023: 
+* Discussed development progress
+* Reviewed code for the sprint
+* Split up UML,Storyboard, Testing before project part 3 deadline
+
+
+
+
+
