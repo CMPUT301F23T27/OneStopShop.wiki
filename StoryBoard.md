@@ -1,22 +1,27 @@
 
 # Storyboard flow (full flow at bottom):
 ## Login/Logout Flow:
-<img width="853" alt="Login_flow" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/851214e2-6b79-4198-bc0a-34325589b4f2">
+<img width="673" alt="Screenshot 2023-12-04 at 3 49 48 PM" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/b99bd1e1-7e64-47e1-93c9-bf609cfb88f8">
 
 
 
 ## Add Item/Scan Flow:
-<img width="938" alt="AddItem_Scan" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/3751626f-1e43-4656-b8f3-7f3eef93ad9f">
+
+![Screenshot 2023-12-04 at 3 58 29 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/b1a59bf4-8318-44d8-8b51-cf4ae5d3cc31)
+
 
 ## Edit Item/Photo Flow:
-<img width="958" alt="ViewItem" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/823859da-e7ee-4c6a-8cbf-af9251c1fbf0">
+![Screenshot 2023-12-04 at 4 00 10 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/776a2209-2a22-46f5-b445-75316f4fa710)
 
 ## Sorting/Filtering/Searching Flow:
-<img width="714" alt="Sort_Search" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/50a417fa-eb5f-473c-9b9d-4069cfb52d84">
+![Screenshot 2023-12-04 at 4 01 37 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/564f407d-9cbf-483a-83a2-920295935ee8)
+
+
 
 
 ## Add Tags Flow:
-<img width="930" alt="AddTags" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/b9719676-d67c-4aed-a275-b693d3815c18">
+
+![Screenshot 2023-12-04 at 4 02 27 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/ddb4f59c-6443-477d-9f0c-934a6005a849)
 
 
 ## Full:
