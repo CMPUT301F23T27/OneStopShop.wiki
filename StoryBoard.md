@@ -23,6 +23,12 @@
 
 ![Screenshot 2023-12-04 at 4 02 27 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/ddb4f59c-6443-477d-9f0c-934a6005a849)
 
+## Photos Flow:
+![Screenshot 2023-12-04 at 4 06 22 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/644ccbcf-273b-497f-abd9-62bb0bb06f61)
+
+
+## Barcode Flow:
+![Screenshot 2023-12-04 at 4 07 40 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/e2047ad7-3c63-4edf-8278-a60376579381)
 
 ## Full:
 <img width="934" alt="Full" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/67509a23-d08f-43ae-9b34-2d420a98b676">
