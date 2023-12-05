@@ -1,6 +1,7 @@
 # UML Diagram
 
-![OneStopShopUML (1)](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/d39a07de-ada3-4687-8223-860c0f5711dc)
+![OneStopShopUML (2)](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/5af836ea-1ee3-4748-95a2-387c82b8910a)
+
 
 
 
