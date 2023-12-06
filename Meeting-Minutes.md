@@ -58,9 +58,9 @@
 
 > > Kyle - multiple select
 
-> > Anhad - xml for sorting/filtering
+> > Anhad - xml for filtering and filter by Make.
 
-> > Romanshu - filter by make/description
+> > Romanshu - filter by description
 
 > > Nivit - sort by make, date, etc.
 
