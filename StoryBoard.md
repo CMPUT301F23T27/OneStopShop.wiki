@@ -28,7 +28,7 @@
 
 
 ## Barcode Flow:
-![Screenshot 2023-12-04 at 4 07 40 PM](https://github.com/CMPUT301F23T27/OneStopShop/assets/91500235/e2047ad7-3c63-4edf-8278-a60376579381)
+<img width="898" alt="barcode" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/9c92be4f-1d25-4032-bc05-4ad65d689a49">
 
 
 
