@@ -54,7 +54,7 @@
 * Reviewed code for the sprint
 * Split up development Process
 
-> > Ahmad - tag class
+> > Ahmad - Photos
 
 > > Kyle - multiple select
 
@@ -71,11 +71,25 @@
 * Reviewed code for the sprint
 * Split up development Process
 * Gave demo for our app to the TA
+> > Ahmad - Barcode, 
+
+> > Kyle - multiple select
+
+> > Anhad - xml for filtering and filter by Make.
+
+> > Romanshu - filter by description
+
+> > Nivit - sort by make, date, etc.
+
+> > Aizal - filter by date
+
+
 
 # Meeting 8 - November 28, 2023: 
 * Discussed development progress
 * Reviewed code for the sprint
 * Talked about some changes and improvements
+
 
 # Meeting 9 - December 3, 2023: 
 * Discussed development progress
