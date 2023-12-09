@@ -10,7 +10,7 @@
 
 
 ## Boundary Classes
-<img width="1155" alt="Boundaries" src="https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/04d66b0c-9768-44c5-8211-c9721ebdac9f">
+![Boundaries](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/74c980a4-cdb7-4594-9e8f-f89c1da5e5c9)
 
 
 [Link to LucidCharts](https://lucid.app/lucidchart/243e2376-c100-487d-b4f3-3fda7ce66b87/edit?viewport_loc=-12946%2C-8688%2C30577%2C15237%2C0_0&invitationId=inv_a0fec825-391b-4b3b-892a-830299443130)
