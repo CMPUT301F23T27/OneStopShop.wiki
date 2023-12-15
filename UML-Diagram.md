@@ -1,5 +1,5 @@
 # UML Diagram
-![Full UML](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/700aa5ab-5248-4e3e-844e-23d18128f5c3)
+![OneStopShopUML - Page 2](https://github.com/CMPUT301F23T27/OneStopShop/assets/133206365/5b897222-bd90-4b2e-bfcb-c461baadad9a)
 
 
 ## Entities
